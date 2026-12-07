@@ -52,24 +52,7 @@ th,td{border:1px solid #ccc;padding:8px;text-align:left;font-size:15px}
 <h2>Who Arowojobe suits</h2>
 <p>Arowojobe Estate suits a buyer who wants land in central Maryland and is prepared to verify title, survey and the channel setback before paying: most of the value here is in plots, including joint-venture plots, not in finished houses. It does not suit a buyer who needs a finished house to move into quickly, or who will not visit after rain. The next step is the same in both estates: shortlist two plots or houses, get the title checked by a lawyer, visit the street after rain, and get the current asking price in writing. All prices here are asking prices from listings, not completed sales, and the figures were checked on 24 November 2026 for Arowojobe and 4 December 2026 for Alaka — confirm every price in writing before you pay anything.</p>
 
-<h2>More Abraham Adesanya Estate guides</h2>
-<ul>
-<li><a href="https://akandeofabuja-glitch.github.io/abraham-adesanya-estate-guide/">Abraham Adesanya Estate, Ajah: A Fact-Based Guide</a></li>
-<li><a href="https://loquacious-piroshki-2c8888.netlify.app/">Renting in Abraham Adesanya Estate, Ajah: What a Renter Pays</a></li>
-<li><a href="https://abraham-adesanya-flooding.pages.dev">Rain and Flooding in Abraham Adesanya Estate, Ajah</a></li>
-<li><a href="https://vercel-prices.vercel.app/">Abraham Adesanya Estate Prices in 2026: Sale and Rent</a></li>
-<li><a href="https://abraham-adesanya-estate.bitbucket.io/">Before You Buy in Abraham Adesanya Estate, Ajah: The Checks That Protect Your Money</a></li>
-<li><a href="https://abraham-adesanya-estate-land-tit.carrd.co/">Land and Titles in Abraham Adesanya Estate, Ajah</a></li>
-<li><a href="https://abraham-adesanya-estate-rules-8342ca.gitlab.io/">Living in Abraham Adesanya Estate, Ajah: Rules, Residents and Community Life</a></li>
-<li><a href="https://abraham-adesanya-estate-inv-o5ehb.sevalla.page/">Investing in Abraham Adesanya Estate, Ajah: Resale, Rent and What Holds Value</a></li>
-<li><a href="https://mirthful-mantis.cloudvent.net">Moving Into Abraham Adesanya Estate, Ajah: A Checklist for New Residents</a></li>
-<li><a href="https://estate-sunrise-hills.readthedocs.io/">Sunrise Hills Estate</a></li>
-<li><a href="https://abraham-adesanya-estate.neocities.org/">Heritage Estates, Lagos: 4 Estates With the Same Name, Prices and How to Tell Them Apart</a></li>
-<li><a href="https://abrahamadesanyaestate.pythonanywhere.com/">Alamutu Estate Fagba Iju Lagos: Prices and 5 Facts</a></li>
-<li><a href="https://estate-federal-housing.tiiny.site/">Federal Housing Estates in Nigeria: History, Prices and Safety for Buyers</a></li>
-<li><a href="https://cloud-stack-railway-production.up.railway.app/estate/">Abraham Adesanya Estate Flood: Causes, Affected Streets and What to Check Before You Buy</a></li>
-<li><a href="https://abraham-adesanya-estate.bitbucket.io/estate/">Ikota Villa Estate Flood Situation: Which Streets Flood, Why, and What the Government Has Done</a></li>
-</ul>
+<p>More from Abraham Adesanya Estate Lekki: our estate guide on <a href="https://cloud-stack-railway-production.up.railway.app/estate/">Railway</a>.</p>
 </body>
 </html>
 `;
